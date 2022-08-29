@@ -1,4 +1,6 @@
 
+![Diagram of gulp](https://user-images.githubusercontent.com/102339574/187314519-1733ecba-fca9-4f36-beaa-d0b1fd669c84.png)
+
 
 ```
 Table users {
