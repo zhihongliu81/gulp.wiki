@@ -10,6 +10,7 @@ Table users {
   last_name varchar(50) [not null]
   email varchar(255) [not null, unique]
   hashed_password varchar(255) [not null]
+  created_at datetime
 }
 
 Table businesses {
@@ -27,6 +28,7 @@ Table businesses {
   lng decimal
   min_price decimal
   max_price decimal
+  created_at datetime
 }
 
 Table reviews {
