@@ -19,7 +19,7 @@
 * Delete: delete a review they have made
 
 ## 4. Search
-* search for businesses by there address
+* search for businesses by their name and address
 * refine the result with price range and rating on the search results page 
 
 ## 5. Google maps API
