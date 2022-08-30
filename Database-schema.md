@@ -1,5 +1,6 @@
 
-![diagram of gulp](https://user-images.githubusercontent.com/102339574/187470836-96aa3fed-85e8-4d16-bd2d-9172092cc02f.png)
+![diagram of gulp](https://user-images.githubusercontent.com/102339574/187500618-a3a4b9ee-60a0-48c4-ac3c-20f9b5322426.png)
+
 
 
 
