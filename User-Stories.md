@@ -64,4 +64,12 @@
     * As a logged in user, I want to be able to delete reviews I have made
          * I would like to have a button on a review which I created that allows me to delete
 
+## Search and Filters
+    * I would like to be able to search for businesses on the navigation bar on any page with or without log in
+    * I would like to be able to refine the result  on the search results page
 
+## Map
+    * I would like to be able to show all the businesses on the google map on the search results page
+    * I would like to be able to show the specified business on the google map on the business detail page
+        * When I clicked the map, it will redirect me to the google map page for getting direction to this business
+    
