@@ -25,8 +25,6 @@ Table businesses {
   country varchar(50)
   phone_number int
   website varchar(255)
-  lat decimal
-  lng decimal
   min_price decimal
   max_price decimal
   created_at datetime
