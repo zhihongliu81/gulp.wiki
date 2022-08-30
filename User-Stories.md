@@ -44,4 +44,24 @@
          * I would like to be able to delete my businesses on the business details page
          * I would like to have a button that when clicked on it will ask for confirmation to delete the business
 
+## Reviews/ratings
+
+### Create
+    * As a logged in user, I want to be able to review a specified business
+        * I would like clickable star rating buttons and a text box for my review
+        * When I enter invalid information, I would like to be notified
+
+### Read
+    * As a logged in user, I want to be able to see all the reviews of a specified business
+         * I would like to see the average rating of the business as stars
+
+### Update
+    * As a logged in user, I want to be able to edit reviews I have made
+        * I would like to be able to edit my review on a specified business page
+        * When I enter invalid information, I would like to be notified
+
+### Delete
+    * As a logged in user, I want to be able to delete reviews I have made
+         * I would like to have a button on a review which I created that allows me to delete
+
 
