@@ -23,7 +23,7 @@ Table businesses {
   state varchar(50)
   zipcode int
   country varchar(50)
-  phone_number int
+  phone_number varchar(20)
   website varchar(255)
   min_price decimal
   max_price decimal
